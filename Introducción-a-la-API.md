@@ -1,0 +1,1 @@
+La API proporciona un conjunto de endpoints para interactuar con una aplicación móvil, un servidor Node.js, una base de datos utilizando Hibernate y un servidor que ejecuta una IA. Esta API permite la validación de usuarios, registro de usuarios, y procesamiento de imágenes utilizando la IA.
