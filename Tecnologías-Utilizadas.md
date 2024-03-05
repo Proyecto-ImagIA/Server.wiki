@@ -1,6 +1,6 @@
 La API está desarrollada en Node.js utilizando el framework Express. Además, se utilizan las siguientes tecnologías:
 
-**Express:** Framework de Node.js para crear servidores web y APIs de manera rápida y sencilla.
+**Express:** Framework de Node.js para crear servidores web y APIs de manera rápida y sencilla.\n
 **Multer:** Middleware de Express para manejar el procesamiento de archivos enviados a través de formularios multipart/form-data.
 **Winston:** Librería para registrar eventos y mensajes de la aplicación de manera eficiente.
 **HTTP:** Módulo nativo de Node.js para realizar peticiones HTTP.
