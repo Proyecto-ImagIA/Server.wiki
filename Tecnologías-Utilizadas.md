@@ -6,4 +6,16 @@ La API está desarrollada en Node.js utilizando el framework Express. Además, s
 **HTTP:** Módulo nativo de Node.js para realizar peticiones HTTP.<br>
 **Hibernate:** Framework de mapeo objeto-relacional (ORM) para Java que proporciona una capa de abstracción entre la base de datos y la aplicación.<br>
 
+## Instalación y Configuración
+Clona el repositorio desde GitHub:
+```
+git clone https://github.com/tu_usuario/tu_repositorio.git
+```
+Instala las dependencias utilizando npm:
+```
+cd tu_repositorio
+npm install
+```
+
+
 
